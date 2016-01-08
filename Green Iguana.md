@@ -1,0 +1,3 @@
+# Green Iguana
+
+The green iguana or common iguana is a large, arboreal, mostly herbivorous species of lizard of the genus Iguana. Despite their name, green iguanas can come in different colors. They are diurnal, arboreal, and are often found near water. When frightened by a predator, green iguanas will attempt to flee, and if near a body of water, they dive into it and swim away. Agile climbers, iguanas can fall up to fifteen meters and land unhurt (iguanas use their hind leg claws to clasp leaves and branches to break a fall). During cold, wet weather, green iguanas prefer to stay on the ground for greater warmth. When swimming, an iguana remains submerged, letting its four legs hang limply against its side. They propel through the water with powerful tail strokes.
