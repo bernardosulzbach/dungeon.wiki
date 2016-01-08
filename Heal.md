@@ -1,3 +1,7 @@
 # Heal
 
 Heal is a very common spell that allows the spellcaster to regenerate health quickly and effectively. It can also be cast on other targets.
+
+## See Also
+
+Tomes; Spells
