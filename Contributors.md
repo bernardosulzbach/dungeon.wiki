@@ -1,5 +1,3 @@
-# Contributors
-
 Everyone that contributed to the project in a significant way and their e-mail addresses:
 
 Bernardo Sulzbach                       - mafagafogigante@gmail.com

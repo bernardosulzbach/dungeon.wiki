@@ -1,5 +1,3 @@
-# License
-
 The GNU General Public License is the most widely used free software license, which guarantees end users (individuals, organizations, companies) the freedoms to run, study, share, and modify the software. The license was originally written by Richard Stallman of the Free Software Foundation.
 The founder of this project (Bernardo Sulzbach) believes in the power of free software. Dungeon is released under GNU GPLv3 license because according to his thoughts everyone should be free to run, study, and modify the game as he or she intends. This license also requires that any program which uses code from Dungeon to also be open source.
 
