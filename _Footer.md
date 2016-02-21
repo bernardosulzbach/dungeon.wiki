@@ -1,1 +1,1 @@
-Dungeon. Licensed under GNU GPLv3.
+Dungeon. Licensed under the BSD 3-Clause license.
