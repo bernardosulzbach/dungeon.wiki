@@ -2,4 +2,4 @@ Heal is a very common spell that allows the spellcaster to regenerate health qui
 
 ## See Also
 
-Tomes; Spells
+[Tomes](https://github.com/mafagafogigante/dungeon/wiki/Tomes/); [Spells](https://github.com/mafagafogigante/dungeon/wiki/Spells/)

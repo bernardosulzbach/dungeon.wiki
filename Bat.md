@@ -2,4 +2,4 @@ Bats are mammals whose forelimbs form webbed wings, making them the only mammals
 
 ## See Also
 
-Fruit Bat
+[Fruit Bat](https://github.com/mafagafogigante/dungeon/wiki/Fruit-Bat/)

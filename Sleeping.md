@@ -6,4 +6,4 @@ Sleeping is also heals the character.
 
 ## See Also
 
-Eating
+[Eating](https://github.com/mafagafogigante/dungeon/wiki/Eating/)

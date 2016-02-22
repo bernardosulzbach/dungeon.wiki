@@ -2,4 +2,4 @@ The day is divided in the following parts: night, from 1:01 to 5:00; dawn, from 
 
 ## See Also
 
-Luminosity
+[Luminosity](https://github.com/mafagafogigante/dungeon/wiki/Luminosity/)

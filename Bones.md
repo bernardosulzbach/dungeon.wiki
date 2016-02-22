@@ -2,4 +2,4 @@ Most creatures in Darrowmere have a bone endoskeleton. These bones may be used a
 
 ## See Also
 
-Decomposition
+[Decomposition](https://github.com/mafagafogigante/dungeon/wiki/Decomposition/)

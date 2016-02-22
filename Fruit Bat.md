@@ -2,4 +2,4 @@ Fruit bats are usually larger than normal bats. The largest attain a wingspan of
 
 ## See Also
 
-Bat
+[Bat](https://github.com/mafagafogigante/dungeon/wiki/Bat/)

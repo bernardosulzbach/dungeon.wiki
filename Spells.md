@@ -2,4 +2,4 @@ The character may learn spells through tomes scattered throughout the world. In 
 
 ## See Also
 
-Tomes; Heal
+[Tomes](https://github.com/mafagafogigante/dungeon/wiki/Tomes/); [Heal](https://github.com/mafagafogigante/dungeon/wiki/Heal/)

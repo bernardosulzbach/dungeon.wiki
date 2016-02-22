@@ -2,4 +2,4 @@ Eating heals the character up to uninjured, which is better than resting for hea
 
 ## See Also
 
-Sleeping
+[Sleeping](https://github.com/mafagafogigante/dungeon/wiki/Sleeping/)

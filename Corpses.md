@@ -2,4 +2,4 @@ Corpses weight as much as the creature and will eventually decompose. The integr
 
 ## See Also
 
-Decomposition
+[Decomposition](https://github.com/mafagafogigante/dungeon/wiki/Decomposition/)

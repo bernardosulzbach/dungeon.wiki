@@ -6,4 +6,4 @@ The darker it gets, the less the character will be able to see.
 
 ## See Also
 
-Parts of Day
+[Parts of Day](https://github.com/mafagafogigante/dungeon/wiki/Parts-of-Day/)
