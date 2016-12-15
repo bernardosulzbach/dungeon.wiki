@@ -8,4 +8,4 @@ This wiki is automatically generated from [this JSON file](https://github.com/ma
 
 If you want to edit an article, create a new issue or submit a pull request.
 
-Wiki generated from v6.1.2
+Wiki generated for Dungeon v6.1.2.
