@@ -1,1 +1,1 @@
-Dungeon v6.1.2. Licensed under the BSD 3-Clause license.
+Dungeon v6.2.0. Licensed under the BSD 3-Clause license.
